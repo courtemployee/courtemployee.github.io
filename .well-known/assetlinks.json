@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.courtemployee.bharatcourtfamily",
+      "sha256_cert_fingerprints": [
+        "D7:70:EE:28:21:DE:B5:1C:42:A4:49:94:77:EB:93:83:61:73:A9:C5:A8:D1:92:ED:11:9A:4B:F2:6F:FF:CB:E1"
+      ]
+    }
+  }
+]
